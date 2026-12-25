@@ -91,7 +91,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 6, 2026',
       certId: 'PKRF3Q187LTE',
-      file: 'google-ai_professional-certificate.png',
+      file: 'image/google-ai_professional-certificate.png',
       verifyUrl: 'https://coursera.org/verify/professional-cert/PKRF3Q187LTE',
       badges: [
         { label: 'Professional Cert', cls: 'sp-amber' },
@@ -119,7 +119,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 4, 2026',
       certId: '9L9GFC9EMLB3',
-      file: 'google-ai_essentials.png',
+      file: 'image/google-ai_essentials.png',
       verifyUrl: 'https://coursera.org/verify/specialization/9L9GFC9EMLB3',
       badges: [
         { label: 'Specialization', cls: 'sp-amber' },
@@ -145,7 +145,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 5, 2026',
       certId: 'E4HCAVBSJ29R',
-      file: 'google-prompting_essentials.png',
+      file: 'image/google-prompting_essentials.png',
       verifyUrl: 'https://coursera.org/verify/specialization/E4HCAVBSJ29R',
       badges: [
         { label: 'Specialization', cls: 'sp-amber' },
@@ -172,7 +172,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 5, 2026',
       certId: 'KNV573TVQLWV',
-      file: 'google-ux_foundations-of-ux-design.png',
+      file: 'image/google-ux_foundations-of-ux-design.png',
       verifyUrl: 'https://coursera.org/verify/KNV573TVQLWV',
       badges: [
         { label: 'UX Design', cls: 'sp-rose' },
@@ -193,7 +193,7 @@
       issuer: 'DigiSkills Training Program',
       date: 'Oct 24, 2024',
       certId: 'QXVFSYNMK',
-      file: 'dstp_graphic-design-qxvfsynmk.png',
+      file: 'image/dstp_graphic-design-qxvfsynmk.png',
       verifyUrl: 'https://digiskills.pk/verify',
       badges: [
         { label: 'DigiSkills', cls: 'sp-live' },
@@ -212,7 +212,7 @@
       issuer: 'DigiSkills Training Program',
       date: 'Oct 24, 2024',
       certId: 'G2Y3A8GMK',
-      file: 'dstp_communication-soft-skills-g2y3a8gmk.png',
+      file: 'image/dstp_communication-soft-skills-g2y3a8gmk.png',
       verifyUrl: 'https://digiskills.pk/verify',
       badges: [
         { label: 'DigiSkills', cls: 'sp-live' },
@@ -231,7 +231,7 @@
       issuer: 'DigiSkills Training Program',
       date: 'Oct 24, 2024',
       certId: '9K9GKHQMK',
-      file: 'dstp_freelancing-9k9gkhqmk.png',
+      file: 'image/dstp_freelancing-9k9gkhqmk.png',
       verifyUrl: 'https://digiskills.pk/verify',
       badges: [
         { label: 'DigiSkills', cls: 'sp-live' },
@@ -249,7 +249,7 @@
       issuer: 'DigiSkills Training Program',
       date: 'Oct 24, 2024',
       certId: 'KFUMWFWMK',
-      file: 'dstp_freelancing-kfumwfwmk.png',
+      file: 'image/dstp_freelancing-kfumwfwmk.png',
       verifyUrl: 'https://digiskills.pk/verify',
       badges: [
         { label: 'DigiSkills', cls: 'sp-live' },
@@ -269,7 +269,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 4, 2026',
       certId: 'O38U6MKZEHDP',
-      file: 'google-ai_fundamentals.png',
+      file: 'image/google-ai_fundamentals.png',
       verifyUrl: 'https://coursera.org/verify/O38U6MKZEHDP',
       badges: [{ label: 'Google AI', cls: 'sp-blue' }],
       tags: ['Google', 'Coursera', 'AI']
@@ -284,7 +284,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 5, 2026',
       certId: '9LPMHSYF368E',
-      file: 'google-ai_brainstorming-and-planning.png',
+      file: 'image/google-ai_brainstorming-and-planning.png',
       verifyUrl: 'https://coursera.org/verify/9LPMHSYF368E',
       badges: [{ label: 'Google AI', cls: 'sp-blue' }],
       tags: ['Google', 'Planning', 'AI']
@@ -299,7 +299,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 5, 2026',
       certId: '7DINUNTS5RNQ',
-      file: 'google-ai_research-and-insights.png',
+      file: 'image/google-ai_research-and-insights.png',
       verifyUrl: 'https://coursera.org/verify/7DINUNTS5RNQ',
       badges: [{ label: 'Google AI', cls: 'sp-blue' }],
       tags: ['Google', 'Research', 'AI']
@@ -314,7 +314,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 5, 2026',
       certId: 'U1Y3ELUZ9NT5',
-      file: 'google-ai_writing-and-communicating.png',
+      file: 'image/google-ai_writing-and-communicating.png',
       verifyUrl: 'https://coursera.org/verify/U1Y3ELUZ9NT5',
       badges: [{ label: 'Google AI', cls: 'sp-blue' }],
       tags: ['Google', 'Writing', 'AI']
@@ -329,7 +329,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 6, 2026',
       certId: '0EG4QHXO4W9U',
-      file: 'google-ai_content-creation.png',
+      file: 'image/google-ai_content-creation.png',
       verifyUrl: 'https://coursera.org/verify/0EG4QHXO4W9U',
       badges: [{ label: 'Google AI', cls: 'sp-blue' }],
       tags: ['Google', 'Content', 'AI']
@@ -344,7 +344,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 6, 2026',
       certId: '3NN3B9XF8CPC',
-      file: 'google-ai_data-analysis.png',
+      file: 'image/google-ai_data-analysis.png',
       verifyUrl: 'https://coursera.org/verify/3NN3B9XF8CPC',
       badges: [{ label: 'Google AI', cls: 'sp-blue' }],
       tags: ['Google', 'Data', 'AI']
@@ -359,7 +359,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 6, 2026',
       certId: '3BO0CY00GMMG',
-      file: 'google-ai_app-building.png',
+      file: 'image/google-ai_app-building.png',
       verifyUrl: 'https://coursera.org/verify/3BO0CY00GMMG',
       badges: [{ label: 'Google AI', cls: 'sp-blue' }],
       tags: ['Google', 'Apps', 'AI']
@@ -376,7 +376,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 3, 2026',
       certId: 'MJALW51ZSAFJ',
-      file: 'google-ai_introduction-to-ai.png',
+      file: 'image/google-ai_introduction-to-ai.png',
       verifyUrl: 'https://coursera.org/verify/MJALW51ZSAFJ',
       badges: [{ label: 'AI Essentials', cls: 'sp-amber' }],
       tags: ['Google', 'Coursera', 'AI']
@@ -391,7 +391,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 3, 2026',
       certId: 'UB79QUMES49C',
-      file: 'google-ai_maximize-productivity.png',
+      file: 'image/google-ai_maximize-productivity.png',
       verifyUrl: 'https://coursera.org/verify/UB79QUMES49C',
       badges: [{ label: 'AI Essentials', cls: 'sp-amber' }],
       tags: ['Google', 'Productivity', 'AI']
@@ -406,7 +406,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 4, 2026',
       certId: 'EOERAMOEZH2U',
-      file: 'google-ai_discover-art-of-prompting.png',
+      file: 'image/google-ai_discover-art-of-prompting.png',
       verifyUrl: 'https://coursera.org/verify/EOERAMOEZH2U',
       badges: [{ label: 'AI Essentials', cls: 'sp-amber' }],
       tags: ['Google', 'Prompting', 'AI']
@@ -421,7 +421,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 4, 2026',
       certId: 'IJG36F6SOFU5',
-      file: 'google-ai_use-ai-responsibly.png',
+      file: 'image/google-ai_use-ai-responsibly.png',
       verifyUrl: 'https://coursera.org/verify/IJG36F6SOFU5',
       badges: [{ label: 'AI Essentials', cls: 'sp-amber' }],
       tags: ['Google', 'Ethics', 'AI']
@@ -436,7 +436,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 4, 2026',
       certId: 'YH6J4L7O8J0O',
-      file: 'google-ai_stay-ahead-of-ai-curve.png',
+      file: 'image/google-ai_stay-ahead-of-ai-curve.png',
       verifyUrl: 'https://coursera.org/verify/YH6J4L7O8J0O',
       badges: [{ label: 'AI Essentials', cls: 'sp-amber' }],
       tags: ['Google', 'Strategy', 'AI']
@@ -453,7 +453,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 4, 2026',
       certId: 'EOY7Z4CX8WEE',
-      file: 'google-prompting_start-writing-prompts.png',
+      file: 'image/google-prompting_start-writing-prompts.png',
       verifyUrl: 'https://coursera.org/verify/EOY7Z4CX8WEE',
       badges: [{ label: 'Prompting', cls: 'sp-violet' }],
       tags: ['Google', 'Prompting', 'AI']
@@ -468,7 +468,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 4, 2026',
       certId: 'V981R22YYNTL',
-      file: 'google-prompting_design-prompts-everyday-tasks.png',
+      file: 'image/google-prompting_design-prompts-everyday-tasks.png',
       verifyUrl: 'https://coursera.org/verify/V981R22YYNTL',
       badges: [{ label: 'Prompting', cls: 'sp-violet' }],
       tags: ['Google', 'Prompting', 'Workflow']
@@ -483,7 +483,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 5, 2026',
       certId: 'IZGEY5E8R47P',
-      file: 'google-prompting_data-analysis-presentations.png',
+      file: 'image/google-prompting_data-analysis-presentations.png',
       verifyUrl: 'https://coursera.org/verify/IZGEY5E8R47P',
       badges: [{ label: 'Prompting', cls: 'sp-violet' }],
       tags: ['Google', 'Data', 'Presentations']
@@ -498,7 +498,7 @@
       issuer: 'Google via Coursera',
       date: 'Aug 5, 2026',
       certId: '7YFWO68D6VFC',
-      file: 'google-prompting_creative-expert-partner.png',
+      file: 'image/google-prompting_creative-expert-partner.png',
       verifyUrl: 'https://coursera.org/verify/7YFWO68D6VFC',
       badges: [{ label: 'Prompting', cls: 'sp-violet' }],
       tags: ['Google', 'Creative', 'Prompting']
@@ -730,7 +730,7 @@
         .map((t) => `<span class="mini-tag">${t}</span>`)
         .join('');
 
-      const encodedImg = `image/${encodeURIComponent(cert.file)}`;
+      const encodedImg = cert.file.split('/').map(encodeURIComponent).join('/');
       card.innerHTML = `
         <img src="${encodedImg}" alt="${cert.title} certificate" class="cert-poster-img" loading="lazy" />
         <div class="poster-scrim"></div>
@@ -820,7 +820,7 @@
     const cert = CERTIFICATES.find((c) => c.id === id);
     if (!cert) return;
 
-    const encodedFile = `image/${encodeURIComponent(cert.file)}`;
+    const encodedFile = cert.file.split('/').map(encodeURIComponent).join('/');
     const imgEl = document.getElementById('cm-img');
     imgEl.src = encodedFile;
     imgEl.alt = `${cert.title} certificate`;
