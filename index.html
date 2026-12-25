@@ -1,439 +1,782 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <title>RAJ UNIVERSE</title>
-    <link rel="stylesheet" href="style.css"/>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RajUniverse — Raj Kumar Solanky Portfolio</title>
+  <meta name="description" content="RajUniverse — Portfolio of Raj Kumar Solanky, Information Technology student at University of Sindh building web apps, offline-first Android apps, and full-stack tools." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-    <div id="sp"></div>
-    <canvas id="bg"></canvas>
-
-    <div id="intro">
-        <div class="intro-ring"><div class="intro-mono">RK</div></div>
-        <div class="intro-title">RAJ UNIVERSE</div>
-        <div class="intro-bar"><div class="intro-fill"></div></div>
-    </div>
-
-<nav>
-  <div class="nav-logo">RAJ&nbsp;UNIVERSE</div>
-  <ul class="nav-links">
-    <li><a href="#about">ABOUT</a></li>
-    <li><a href="#projects">PROJECTS</a></li>
-    <li><a href="#skills">SKILLS</a></li>
-    <li><a href="#education">EDUCATION</a></li>
-    <li><a href="#contact">CONTACT</a></li>
-  </ul>
-  <button class="burger" id="burg"><span></span><span></span><span></span></button>
-</nav>
-<div class="mob-menu" id="mob"></div>
-
-  <a href="#about" onclick="closeMob()">ABOUT</a>
-  <a href="#projects" onclick="closeMob()">PROJECTS</a>
-  <a href="#skills" onclick="closeMob()">SKILLS</a>
-  <a href="#education" onclick="closeMob()">EDUCATION</a>
-  <a href="#contact" onclick="closeMob()">CONTACT</a>
-</div>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-wrap">
-    <div>
-      <p class="hero-eyebrow ha0">WELCOME TO THE DIGITAL COSMOS</p>
-      <h1 class="hero-name ha1">
-        <span class="hn-light">RAJ KUMAR</span>
-        <span class="hn-grad">SOLANKY</span>
-      </h1>
-      <p class="hero-sub ha2">Information Technology student at University of Sindh — crafting offline-first Android apps, full-stack web tools, and immersive digital experiences.</p>
-      <div class="hero-btns ha3">
-        <a href="#projects" class="btn-c">Explore Work</a>
-        <a href="#contact" class="btn-g">Contact Me</a>
-      </div>
-    </div>
-    <div class="hero-avatar ha4">
-      <div class="av-ring">
-        <img src="image/dp.png" alt="Raj Kumar Solanky" class="av-img"
-          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-        <div class="av-fallback" style="display:none">RK</div>
-        <div class="av-online"></div>
-      </div>
-    </div>
+<body data-slide="0">
+  <!-- Ambient warm blurred backdrop -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="ambient-grain"></div>
   </div>
-</section>
+  <div id="scroll-progress" aria-hidden="true"></div>
 
-<!-- ABOUT -->
-<section id="about" class="reveal">
-  <div class="sec-max">
-    <div class="sec-label">WHO I AM</div>
-    <h2 class="sec-title">Cosmic Creator</h2>
-    <div class="about-grid">
-      <div class="glass-card">
-        <div style="font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.2em;color:var(--p);margin-bottom:1rem">CAREER OBJECTIVE</div>
-        <p style="color:var(--muted);font-size:.92rem;line-height:1.9;font-weight:300">Dedicated Information Technology student at University of Sindh, passionate about software development, web technologies, and problem-solving. Seeking opportunities to apply technical skills, gain practical experience, and contribute effectively in a professional IT environment.</p>
-        <div class="stat-row">
-          <div class="stat-item"><div class="stat-num">3</div><div class="stat-lbl">PROJECTS BUILT</div></div>
-          <div class="stat-item"><div class="stat-num">2</div><div class="stat-lbl">CERTIFICATIONS</div></div>
-          <div class="stat-item"><div class="stat-num">6+</div><div class="stat-lbl">TECHNOLOGIES</div></div>
-        </div>
+  <div class="page-shell">
+    <!-- MINIMAL GOLD-ACCENT TOP HEADER (Reference Left-Upper Design) -->
+    <header class="site-header minimal-header" id="site-header">
+      <a href="#explore" class="brand-lockup minimal-brand" aria-label="RajUniverse Home">
+        <span class="minimal-logo-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 7H19C24.5 7 28 10 28 14.5C28 18.2 25.6 20.8 21.8 21.7L28 29H23.2L17.6 22.1H12V29H8V7Z" fill="url(#goldMark)"/>
+            <path d="M12 10.6V18.5H18.4C21.6 18.5 23.6 17 23.6 14.5C23.6 12.1 21.6 10.6 18.4 10.6H12Z" fill="#232224"/>
+            <path d="M5 10L8 7V29L5 26V10Z" fill="url(#goldMark)" fill-opacity="0.45"/>
+            <defs>
+              <linearGradient id="goldMark" x1="5" y1="7" x2="28" y2="29" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f2cf84"/>
+                <stop offset="1" stop-color="#c9933b"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+      </a>
+
+      <nav class="minimal-nav" aria-label="Primary navigation">
+        <a href="#explore" class="nav-tab active" data-section="explore">Explore</a>
+        <a href="#projects" class="nav-tab" data-section="projects">Projects</a>
+        <a href="#certificates" class="nav-tab" data-section="certificates">Certificates</a>
+        <a href="#skills" class="nav-tab" data-section="skills">Skills</a>
+        <a href="#about" class="nav-tab" data-section="about">About</a>
+      </nav>
+
+      <div class="minimal-header-right">
+        <button type="button" class="minimal-search-box" id="open-search" aria-label="Search portfolio (Ctrl+K)" title="Search portfolio">
+          <span>Search</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+        </button>
       </div>
-      <div class="glass-card">
-        <div style="font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.2em;color:var(--p);margin-bottom:1rem">CONTACT INFO</div>
-        <ul class="contact-list">
-          <li><span class="ico">📞</span> <span>+92 302 1346064</span></li>
-          <li><span class="ico">📧</span> <a href="mailto:rajkumar.solinky@gmail.com">rajkumar.solinky@gmail.com</a></li>
-          <li><span class="ico">🔗</span> <a href="https://linkedin.com/in/rajkumarsolanky/">linkedin.com/in/rajkumarsolanky</a></li>
-          <li><span class="ico">📍</span> <span>Jamshoro, Sindh, Pakistan</span></li>
-          <li><span class="ico">🏷️</span> <span>Surname: Solanky</span></li>
-          <li><span class="ico">💼</span> <span>Fresh Candidate — Open to Opportunities</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+    </header>
 
-<!-- PROJECTS -->
-<section id="projects" class="reveal">
-  <div class="sec-max">
-    <div class="sec-label">WHAT I'VE BUILT</div>
-    <h2 class="sec-title">Cosmic Creations</h2>
-    <div class="proj-grid">
-
-      <div class="proj-card">
-        <div class="proj-img-wrap">
-          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=800" class="proj-img" alt="Nagarparkar"/>
-          <div class="proj-img-overlay"></div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-cat">TOURISM · WEB</div>
-          <div class="proj-badges"><span class="pbadge pb-live">LIVE DEMO</span></div>
-          <div class="proj-name">Nagarparkar Tourism</div>
-          <p class="proj-desc">Responsive tourism website showcasing culture, heritage, and attractions of Nagarparkar, Sindh. Features semantic HTML5, mobile-friendly navigation, and optimized assets.</p>
-          <div class="proj-stack">
-            <span class="ps-tag">HTML5</span><span class="ps-tag">CSS3</span><span class="ps-tag">JavaScript</span><span class="ps-tag">Responsive UI</span>
+    <main>
+      <!-- EDITORIAL PORTRAIT HERO (Reference Left-Upper Design) -->
+      <section class="editorial-hero" id="explore" aria-label="Introduction">
+        <div class="editorial-hero-left">
+          <div class="ed-intro-row">
+            <span class="ed-im">I'M</span>
+            <h1 class="ed-name">Raj Kumar</h1>
+          </div>
+          <p class="ed-role">
+            Information Technology Student &amp;<br />
+            Full-Stack / Android Developer
+          </p>
+          <div class="ed-cta-row">
+            <a href="#contact" class="ed-btn-gold">Contact Me</a>
+            <a href="Raj%20Kumar%20Cv.pdf" target="_blank" rel="noopener" class="ed-btn-subtle">CV ↗</a>
           </div>
         </div>
-      </div>
 
-      <div class="proj-card">
-        <div class="proj-img-wrap">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800" class="proj-img" alt="Sindh Board"/>
-          <div class="proj-img-overlay"></div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-cat">ED-TECH · ANDROID</div>
-          <div class="proj-badges"><span class="pbadge pb-fyp">FYP</span><span class="pbadge pb-wip">IN DEV</span></div>
-          <div class="proj-name">Sindh Board Digital Learning</div>
-          <p class="proj-desc">Offline Android learning app for Class 9–10 students under Sindh Board curriculum. Built with MVC architecture, SQLite database, and PDF viewer — designed for limited internet access.</p>
-          <div class="proj-stack">
-            <span class="ps-tag">Java</span><span class="ps-tag">Android Studio</span><span class="ps-tag">SQLite</span><span class="ps-tag">MVC</span><span class="ps-tag">Offline-First</span>
+        <div class="editorial-hero-center">
+          <div class="ed-portrait-wrap" data-action="profile" tabindex="0" role="button" aria-label="View profile of Raj Kumar Solanky">
+            <img src="image/dp.jpg" alt="Raj Kumar Solanky" class="ed-portrait" onerror="this.style.display='none'" />
           </div>
         </div>
-      </div>
 
-      <div class="proj-card">
-        <div class="proj-img-wrap">
-          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800" class="proj-img" alt="YT Rajloader"/>
-          <div class="proj-img-overlay"></div>
+        <aside class="ed-social-rail" aria-label="Quick contact links">
+          <span class="ed-rail-line" aria-hidden="true"></span>
+          <a href="mailto:rajkumar.solinky@gmail.com" class="ed-social-link" aria-label="Email Raj Kumar" title="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-10 6L2 7"/>
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/rajkumarsolanky/" target="_blank" rel="noopener" class="ed-social-link" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <a href="tel:+923021346064" class="ed-social-link" aria-label="Call Raj Kumar" title="Phone">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </a>
+          <a href="Raj%20Kumar%20Cv.pdf" target="_blank" rel="noopener" class="ed-social-link" aria-label="Download CV" title="CV PDF">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="8" y1="13" x2="16" y2="13"/>
+              <line x1="8" y1="17" x2="13" y2="17"/>
+            </svg>
+          </a>
+        </aside>
+      </section>
+
+      <!-- CATEGORY / TECH FILTER TILES -->
+      <section class="filter-strip-wrap" aria-label="Filter by technology or domain">
+        <div class="filter-strip" id="filter-strip">
+          <button type="button" class="filter-tile active" data-filter="all">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_all-Universe.svg" alt="" class="tile-svg" />
+            </span>
+            <span>All Universe</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="web">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_web-dev.svg" alt="" class="tile-svg" />
+            </span>
+            <span>Web Dev</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="android">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_android-studio.svg" alt="" class="tile-svg" />
+            </span>
+            <span>Android</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="java">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_java.svg" alt="" class="tile-svg" />
+            </span>
+            <span>Java</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="kotlin">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_kotlin.svg" alt="" class="tile-svg" />
+            </span>
+            <span>Kotlin</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="fullstack">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_full-stack.svg" alt="" class="tile-svg tile-svg-invert" />
+            </span>
+            <span>Full-Stack</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="python">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_python.svg" alt="" class="tile-svg" />
+            </span>
+            <span>Python &amp; Flask</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="database">
+            <span class="tile-badge-pair" aria-hidden="true">
+              <span class="tile-badge tb-svg">
+                <img src="image/ic_sqlite.svg" alt="" class="tile-svg" />
+              </span>
+              <span class="tile-badge tb-svg">
+                <img src="image/ic_mysql.svg" alt="" class="tile-svg tile-svg-bright" />
+              </span>
+            </span>
+            <span>SQLite &amp; MySQL</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="supabase">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_supabase.svg" alt="" class="tile-svg" />
+            </span>
+            <span>Supabase</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="3d">
+            <span class="tile-badge tb-svg" aria-hidden="true">
+              <img src="image/ic_blender.svg" alt="" class="tile-svg" />
+            </span>
+            <span>Blender 3D</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="git">
+            <span class="tile-badge-pair" aria-hidden="true">
+              <span class="tile-badge tb-svg">
+                <img src="image/ic_git.svg" alt="" class="tile-svg" />
+              </span>
+              <span class="tile-badge tb-svg">
+                <img src="image/ic_github.svg" alt="" class="tile-svg tile-svg-invert" />
+              </span>
+            </span>
+            <span>Git &amp; GitHub</span>
+          </button>
+          <button type="button" class="filter-tile" data-filter="soft">
+            <span class="tile-badge tb-soft" aria-hidden="true">✦</span>
+            <span>Soft Skills</span>
+          </button>
         </div>
-        <div class="proj-body">
-          <div class="proj-cat">FULL STACK · WEB</div>
-          <div class="proj-badges"><span class="pbadge pb-fs">FULL STACK</span></div>
-          <div class="proj-name">YT 4K Rajloader</div>
-          <p class="proj-desc">YouTube downloader web app supporting up to 4K quality. Features real-time download progress via SSE, smart format selection, FFmpeg merging, and a modern dark-themed UI.</p>
-          <div class="proj-stack">
-            <span class="ps-tag">Python</span><span class="ps-tag">Flask</span><span class="ps-tag">yt-dlp</span><span class="ps-tag">FFmpeg</span><span class="ps-tag">SSE</span>
+      </section>
+
+      <!-- SHELF 1: FEATURED CREATIONS (PROJECTS) -->
+      <section class="shelf-section reveal" id="projects">
+        <div class="shelf-header">
+          <div class="shelf-title-group">
+            <h2 class="shelf-title">Featured creations</h2>
+            <span class="shelf-count" id="project-count">4 projects built</span>
+          </div>
+          <div class="shelf-controls">
+            <button type="button" class="reset-filter-btn" id="reset-filter">Clear filter ×</button>
           </div>
         </div>
-      </div>
 
+        <div class="projects-grid" id="projects-grid">
+          <!-- Discover Nagarparkar (Updated from LinkedIn post) -->
+          <article class="poster-card hero-art-nagarparkar" data-project="nagarparkar" data-tags="all web html css js font-awesome responsive" tabindex="0" role="button">
+            <img src="image/nagarparkar.jpg" alt="Discover Nagarparkar Tourism Website" class="poster-img" loading="lazy" />
+            <div class="poster-scrim"></div>
+            <div class="poster-badges">
+              <span class="status-pill sp-live">Live Demo</span>
+              <span class="status-pill sp-dark">Jun–Jul 2025</span>
+            </div>
+            <div class="poster-body">
+              <div class="poster-cat">Tourism &amp; Travel Guide · Web</div>
+              <h3 class="poster-title">Discover Nagarparkar</h3>
+              <p class="poster-desc">Responsive tourism &amp; travel guide highlighting Nagarparkar's temples, mountains, nature spots &amp; cultural heritage in Tharparkar District, Pakistan.</p>
+              <div class="poster-tags">
+                <span class="mini-tag">HTML5</span>
+                <span class="mini-tag">CSS3</span>
+                <span class="mini-tag">JavaScript</span>
+                <span class="mini-tag">Font Awesome</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- SindhTaleem (Updated from LinkedIn FYP post) -->
+          <article class="poster-card hero-art-sindhboard" data-project="sindh-board" data-tags="all android java sqlite database mvc offline edtech" tabindex="0" role="button">
+            <img src="image/sindhtaleem.jpg" alt="SindhTaleem Educational App" class="poster-img" style="object-position:center 22%" loading="lazy" />
+            <div class="poster-scrim"></div>
+            <div class="poster-badges">
+              <span class="status-pill sp-amber">FYP · 2027</span>
+              <span class="status-pill sp-dark">Android</span>
+            </div>
+            <div class="poster-body">
+              <div class="poster-cat">Ed-Tech · Android FYP</div>
+              <h3 class="poster-title">SindhTaleem</h3>
+              <p class="poster-desc">"Ab Parhna Hua Asaan!" — Matric (Class 9–10) learning app for Sindh Board students with Daily Quizzes, Leaderboards, Exam Center &amp; localized UI.</p>
+              <div class="poster-tags">
+                <span class="mini-tag">Java</span>
+                <span class="mini-tag">Android Studio</span>
+                <span class="mini-tag">SQLite</span>
+                <span class="mini-tag">MVC</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Music — Glassmorphic Offline Android Player (Added from LinkedIn post) -->
+          <article class="poster-card hero-art-music" data-project="music-app" data-tags="all android kotlin media3 exoplayer offline open-source uiux" tabindex="0" role="button">
+            <img src="image/music-app.jpg" alt="Music — RajUniverse Android App" class="poster-img" style="object-position:center 32%" loading="lazy" />
+            <div class="poster-scrim"></div>
+            <div class="poster-badges">
+              <span class="status-pill sp-live">Open Source</span>
+              <span class="status-pill sp-dark">Android · Kotlin</span>
+            </div>
+            <div class="poster-body">
+              <div class="poster-cat">Audio · Android App</div>
+              <h3 class="poster-title">Music — RajUniverse</h3>
+              <p class="poster-desc">Offline-first Android music player built with Kotlin, Media3 &amp; ExoPlayer featuring a real-time dynamic Glassmorphism UI, Hi-Res audio &amp; live accent colors.</p>
+              <div class="poster-tags">
+                <span class="mini-tag">Kotlin</span>
+                <span class="mini-tag">Media3</span>
+                <span class="mini-tag">ExoPlayer</span>
+                <span class="mini-tag">Glassmorphism</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- YT 4K Rajloader -->
+          <article class="poster-card hero-art-rajloader" data-project="yt-rajloader" data-tags="all web fullstack python flask yt-dlp ffmpeg sse" tabindex="0" role="button">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=900" alt="YT 4K Rajloader" class="poster-img" loading="lazy" />
+            <div class="poster-scrim"></div>
+            <div class="poster-badges">
+              <span class="status-pill sp-amber">Full Stack</span>
+            </div>
+            <div class="poster-body">
+              <div class="poster-cat">Full Stack · Web</div>
+              <h3 class="poster-title">YT 4K Rajloader</h3>
+              <p class="poster-desc">YouTube downloader web app supporting up to 4K quality with real-time progress via SSE, smart format selection, and FFmpeg merging.</p>
+              <div class="poster-tags">
+                <span class="mini-tag">Python</span>
+                <span class="mini-tag">Flask</span>
+                <span class="mini-tag">yt-dlp</span>
+                <span class="mini-tag">FFmpeg</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Honest empty state when filtering by a skill without a published project yet -->
+          <div class="filter-empty" id="filter-empty">
+            <p>No published project card is tagged with <strong id="filter-empty-name"></strong> yet — check out the matching skills in the shelf below!</p>
+            <button type="button" class="btn-glass-pill" id="empty-reset-btn">Show all 4 projects</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHELF 2: CERTIFICATIONS (Matches Projects Poster Card Design) -->
+      <section class="shelf-section reveal" id="certificates">
+        <div class="shelf-header">
+          <div class="shelf-title-group">
+            <h2 class="shelf-title">Certificates</h2>
+            <span class="shelf-count" id="cert-count">24 verified certificates in certification/</span>
+          </div>
+        </div>
+
+        <div class="cert-filter-bar" role="tablist" aria-label="Filter certificates by track">
+          <button type="button" class="cert-tab active" data-cert-filter="all" role="tab" aria-selected="true">All (24)</button>
+          <button type="button" class="cert-tab" data-cert-filter="flagship" role="tab" aria-selected="false">Programs &amp; Specializations (3)</button>
+          <button type="button" class="cert-tab" data-cert-filter="google-ai" role="tab" aria-selected="false">Google AI (7)</button>
+          <button type="button" class="cert-tab" data-cert-filter="essentials" role="tab" aria-selected="false">AI Essentials (5)</button>
+          <button type="button" class="cert-tab" data-cert-filter="prompting" role="tab" aria-selected="false">Prompting (4)</button>
+          <button type="button" class="cert-tab" data-cert-filter="ux" role="tab" aria-selected="false">UX Design (1)</button>
+          <button type="button" class="cert-tab" data-cert-filter="dstp" role="tab" aria-selected="false">DigiSkills (4)</button>
+        </div>
+
+        <div class="cert-poster-grid" id="cert-poster-grid"></div>
+
+        <div class="cert-more-wrap" id="cert-more-wrap">
+          <button type="button" class="btn-glass-pill" id="cert-toggle-all">Show all 24 certificates</button>
+        </div>
+      </section>
+
+      <!-- SHELF 2: SKILLS & CAPABILITIES -->
+      <section class="shelf-section reveal" id="skills">
+        <div class="shelf-header">
+          <div class="shelf-title-group">
+            <h2 class="shelf-title">Skills &amp; technologies</h2>
+            <span class="shelf-count">Core toolkit, soft skills &amp; languages</span>
+          </div>
+          <div class="shelf-controls">
+            <button type="button" class="arrow-btn" data-scroll-target="skills-track" data-dir="-1" aria-label="Scroll skills left">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button type="button" class="arrow-btn" data-scroll-target="skills-track" data-dir="1" aria-label="Scroll skills right">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="shelf-track" id="skills-track">
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <div>
+                <div class="gcard-title">Technical Skills</div>
+                <div class="gcard-sub">Development foundations</div>
+              </div>
+              <span class="gcard-icon" aria-hidden="true">⚡</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip" data-skill="web">HTML / CSS / JS</span>
+              <span class="skill-chip" data-skill="android java">Java (Android Dev)</span>
+              <span class="skill-chip" data-skill="android kotlin">Kotlin</span>
+              <span class="skill-chip" data-skill="python fullstack">Python / Flask</span>
+              <span class="skill-chip" data-skill="database">MySQL / SQLite</span>
+              <span class="skill-chip" data-skill="database supabase">Supabase</span>
+              <span class="skill-chip" data-skill="git">Git &amp; GitHub</span>
+              <span class="skill-chip" data-skill="3d">Blender 3D</span>
+            </div>
+          </div>
+
+          <div class="glass-shelf-card wide">
+            <div class="gcard-top">
+              <div>
+                <div class="gcard-title">Technologies &amp; Tools</div>
+                <div class="gcard-sub">14 everyday tools</div>
+              </div>
+              <span class="gcard-icon" aria-hidden="true">🛠️</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip" data-skill="web">HTML5</span>
+              <span class="skill-chip" data-skill="web">CSS3</span>
+              <span class="skill-chip" data-skill="web fullstack">JavaScript</span>
+              <span class="skill-chip" data-skill="python fullstack">Python</span>
+              <span class="skill-chip" data-skill="android java">Java</span>
+              <span class="skill-chip" data-skill="android kotlin">Kotlin</span>
+              <span class="skill-chip" data-skill="python fullstack">Flask</span>
+              <span class="skill-chip" data-skill="android">Android Studio</span>
+              <span class="skill-chip" data-skill="database android">SQLite</span>
+              <span class="skill-chip" data-skill="database">MySQL</span>
+              <span class="skill-chip" data-skill="database supabase">Supabase</span>
+              <span class="skill-chip" data-skill="git">Git &amp; GitHub</span>
+              <span class="skill-chip" data-skill="3d">Blender</span>
+              <span class="skill-chip">MS Office</span>
+            </div>
+          </div>
+
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <div>
+                <div class="gcard-title">Soft Skills</div>
+                <div class="gcard-sub">Teamwork &amp; delivery</div>
+              </div>
+              <span class="gcard-icon" aria-hidden="true">🤝</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip" data-skill="soft">Communication</span>
+              <span class="skill-chip" data-skill="soft">Leadership</span>
+              <span class="skill-chip" data-skill="soft">Team Work</span>
+              <span class="skill-chip" data-skill="soft">Problem Solving</span>
+              <span class="skill-chip" data-skill="soft">Time Management</span>
+            </div>
+          </div>
+
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <div>
+                <div class="gcard-title">Languages</div>
+                <div class="gcard-sub">Spoken proficiency</div>
+              </div>
+              <span class="gcard-icon" aria-hidden="true">🌍</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip">English — Fluent</span>
+              <span class="skill-chip">Sindhi — Native</span>
+              <span class="skill-chip">Urdu — Fluent</span>
+            </div>
+          </div>
+
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <div>
+                <div class="gcard-title">Interests</div>
+                <div class="gcard-sub">What excites me</div>
+              </div>
+              <span class="gcard-icon" aria-hidden="true">✨</span>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip" data-skill="fullstack">Software Development</span>
+              <span class="skill-chip" data-skill="web">Web Development</span>
+              <span class="skill-chip" data-skill="3d">3D Modeling &amp; Animation</span>
+              <span class="skill-chip">IT Projects &amp; Innovation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHELF 3: EDUCATION & CERTIFICATIONS -->
+      <section class="shelf-section reveal" id="education">
+        <div class="shelf-header">
+          <div class="shelf-title-group">
+            <h2 class="shelf-title">Education &amp; certifications</h2>
+            <span class="shelf-count">Academic journey &amp; credentials</span>
+          </div>
+          <div class="shelf-controls">
+            <button type="button" class="arrow-btn" data-scroll-target="edu-track" data-dir="-1" aria-label="Scroll education left">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button type="button" class="arrow-btn" data-scroll-target="edu-track" data-dir="1" aria-label="Scroll education right">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="shelf-track" id="edu-track">
+          <div class="glass-shelf-card wide">
+            <div class="gcard-top">
+              <span class="edu-meta-year ongoing">2023–2027 · Ongoing</span>
+              <span class="gcard-icon" aria-hidden="true">🎓</span>
+            </div>
+            <div class="gcard-title">BS — Information Technology</div>
+            <div class="edu-inst">University of Sindh, Jamshoro</div>
+            <p class="edu-desc">Studying core software engineering, web technologies, databases, and mobile application development.</p>
+          </div>
+
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <span class="edu-meta-year">Certificate</span>
+              <span class="gcard-icon" aria-hidden="true">🏅</span>
+            </div>
+            <div class="gcard-title">CIT</div>
+            <div class="edu-inst">Certificate in Information Technology</div>
+            <p class="edu-desc">Foundational training across IT tools, productivity workflows, and computing essentials.</p>
+          </div>
+
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <span class="edu-meta-year">Certificate</span>
+              <span class="gcard-icon" aria-hidden="true">🌐</span>
+            </div>
+            <div class="gcard-title">Web Design Certificate</div>
+            <div class="edu-inst">Dotcom Center</div>
+            <p class="edu-desc">Hands-on certification in responsive page layout, HTML/CSS styling, and modern web design fundamentals.</p>
+          </div>
+
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <span class="edu-meta-year">2020–2022</span>
+              <span class="gcard-icon" aria-hidden="true">📘</span>
+            </div>
+            <div class="gcard-title">Intermediate — Pre-Medical</div>
+            <div class="edu-inst">Board of Intermediate Education</div>
+            <p class="edu-desc">Completed higher secondary education before transitioning into Information Technology.</p>
+          </div>
+
+          <div class="glass-shelf-card">
+            <div class="gcard-top">
+              <span class="edu-meta-year">2018–2020</span>
+              <span class="gcard-icon" aria-hidden="true">🔬</span>
+            </div>
+            <div class="gcard-title">Matriculation — Science</div>
+            <div class="edu-inst">Board of Secondary Education</div>
+            <p class="edu-desc">Built a strong analytical foundation in science and mathematics.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHELF 4: ABOUT & CONTACT DUAL GLASS PANEL -->
+      <section class="shelf-section reveal" id="about">
+        <div class="shelf-header">
+          <div class="shelf-title-group">
+            <h2 class="shelf-title">About &amp; connect</h2>
+            <span class="shelf-count">Career objective &amp; direct contact</span>
+          </div>
+        </div>
+
+        <div class="about-panel-grid">
+          <div class="panel-glass">
+            <div class="panel-eyebrow">Who I Am</div>
+            <h3 class="panel-heading">Dedicated IT Student &amp; Builder</h3>
+            <p class="panel-copy">
+              Dedicated Information Technology student at University of Sindh, passionate about software development, web technologies, and problem-solving. Seeking opportunities to apply technical skills, gain practical experience, and contribute effectively in a professional IT environment.
+            </p>
+            <div class="stats-strip">
+              <div class="stat-tile">
+                <div class="stat-num">4</div>
+                <div class="stat-lbl">Projects Built</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-num">24+</div>
+                <div class="stat-lbl">Certificates</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-num">6+</div>
+                <div class="stat-lbl">Technologies</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-glass profile-connect-card">
+            <div class="pc-head">
+              <div class="pc-avatar-wrap">
+                <img src="image/dp.jpg" alt="Raj Kumar Solanky" class="pc-avatar" onerror="this.style.display='none'" />
+                <span class="pc-status-dot" title="Open to Opportunities" aria-hidden="true"></span>
+              </div>
+              <div class="pc-identity">
+                <h3 class="pc-name">Raj Kumar Solanky</h3>
+                <div class="pc-meta">
+                  <span>Surname: Solanky</span>
+                  <span class="pc-dot" aria-hidden="true">•</span>
+                  <span class="pc-badge">Fresh Candidate</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pc-contact-list">
+              <a href="tel:+923021346064" class="pc-item">
+                <span class="pc-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <span class="pc-text">
+                  <span class="pc-lbl">Phone</span>
+                  <span class="pc-val">+92 302 1346064</span>
+                </span>
+                <span class="pc-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="mailto:rajkumar.solinky@gmail.com" class="pc-item">
+                <span class="pc-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-10 6L2 7"/>
+                  </svg>
+                </span>
+                <span class="pc-text">
+                  <span class="pc-lbl">Email</span>
+                  <span class="pc-val">rajkumar.solinky@gmail.com</span>
+                </span>
+                <span class="pc-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="https://linkedin.com/in/rajkumarsolanky/" target="_blank" rel="noopener" class="pc-item">
+                <span class="pc-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </span>
+                <span class="pc-text">
+                  <span class="pc-lbl">LinkedIn</span>
+                  <span class="pc-val">linkedin.com/in/rajkumarsolanky</span>
+                </span>
+                <span class="pc-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="pc-item static">
+                <span class="pc-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <span class="pc-text">
+                  <span class="pc-lbl">Location</span>
+                  <span class="pc-val">Jamshoro, Sindh, Pakistan</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="pc-actions">
+              <a href="mailto:rajkumar.solinky@gmail.com" class="pc-btn-gold">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-10 6L2 7"/>
+                </svg>
+                Email Me
+              </a>
+              <a href="Raj%20Kumar%20Cv.pdf" target="_blank" rel="noopener" class="pc-btn-outline">
+                CV ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA BANNER -->
+      <section class="cta-banner reveal" id="contact">
+        <div>
+          <h2>Build Something Extraordinary</h2>
+          <p>Available for internships, collaborative projects, and professional IT opportunities.</p>
+        </div>
+        <div class="cta-group">
+          <a href="mailto:rajkumar.solinky@gmail.com" class="btn-solid-white">Start a conversation</a>
+          <a href="https://linkedin.com/in/rajkumarsolanky/" target="_blank" rel="noopener" class="btn-glass-pill">Connect on LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p>© 2026 RajUniverse · Raj Kumar Solanky</p>
+      <div class="footer-links">
+        <a href="#explore">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#skills">Skills</a>
+        <a href="Raj%20Kumar%20Cv.pdf" target="_blank" rel="noopener">CV</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">×</button>
+      <div class="modal-hero">
+        <img id="pm-img" src="" alt="" />
+        <div class="modal-hero-scrim"></div>
+        <div class="modal-hero-text">
+          <div class="poster-badges" style="position:static;margin-bottom:10px" id="pm-badges"></div>
+          <h3 class="poster-title" id="pm-title" style="font-size:1.75rem;margin-bottom:4px"></h3>
+          <div class="poster-cat" id="pm-cat" style="margin-bottom:0"></div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p class="panel-copy" id="pm-desc" style="margin-bottom:8px"></p>
+        <div class="modal-section-label">Key Highlights</div>
+        <ul class="modal-highlights" id="pm-highlights"></ul>
+        <div class="modal-section-label">Stack &amp; Skills Used</div>
+        <div class="chip-wrap" id="pm-stack"></div>
+        <div class="cta-group" style="margin-top:24px">
+          <a href="#" target="_blank" rel="noopener" class="btn-solid-white" id="pm-live" style="display:none">Live Demo ↗</a>
+          <a href="mailto:rajkumar.solinky@gmail.com" class="btn-solid-white" id="pm-contact">Ask about this project</a>
+          <a href="#" target="_blank" rel="noopener" class="btn-glass-pill" id="pm-github" style="display:none">GitHub Repo ↗</a>
+          <a href="#" target="_blank" rel="noopener" class="btn-glass-pill" id="pm-post" style="display:none">LinkedIn Post ↗</a>
+          <button type="button" class="btn-glass-pill" data-close-modal>Close</button>
+        </div>
+      </div>
     </div>
   </div>
-</section>
 
-<!-- SKILLS -->
-<section id="skills" class="reveal">
-  <div class="sec-max">
-    <div class="sec-label">WHAT I KNOW</div>
-    <h2 class="sec-title">Universe Technologies</h2>
-    <div class="skills-grid">
-      <div class="skill-group">
-        <div class="sg-title">⚡ TECHNICAL SKILLS</div>
-        <div class="tags">
-          <span class="stag tc">HTML / CSS / JS</span>
-          <span class="stag tc">Java (Android Dev)</span>
-          <span class="stag tc">Python / Flask</span>
-          <span class="stag tc">MySQL / SQLite</span>
-          <span class="stag tc">Git &amp; GitHub</span>
-          <span class="stag tc">Blender 3D</span>
-        </div>
+  <!-- CERTIFICATE DETAIL & IMAGE PREVIEW MODAL -->
+  <div class="modal-backdrop" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cm-title">
+    <div class="modal-dialog cert-modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close certificate">×</button>
+      <div class="cert-img-frame-wrap">
+        <img id="cm-img" class="cert-modal-img" src="" alt="Certificate preview" />
       </div>
-      <div class="skill-group">
-        <div class="sg-title">🛠️ TECHNOLOGIES</div>
-        <div class="tags">
-          <span class="stag tp">HTML5</span><span class="stag tp">CSS3</span>
-          <span class="stag tp">JavaScript</span><span class="stag tp">Python</span>
-          <span class="stag tp">Java</span><span class="stag tp">Flask</span>
-          <span class="stag tp">Android Studio</span><span class="stag tp">SQLite</span>
-          <span class="stag tp">MySQL</span><span class="stag tp">Git &amp; GitHub</span>
-          <span class="stag tp">Blender</span><span class="stag tp">MS Office</span>
+      <div class="modal-body">
+        <div class="poster-badges" style="position:static;margin-bottom:10px" id="cm-badges"></div>
+        <h3 class="poster-title" id="cm-title" style="font-size:1.55rem;margin-bottom:4px"></h3>
+        <div class="poster-cat" id="cm-cat" style="margin-bottom:8px"></div>
+        <div class="cert-modal-meta-grid">
+          <div class="cert-meta-box">
+            <div class="cert-meta-lbl">Issuer</div>
+            <div class="cert-meta-val" id="cm-issuer"></div>
+          </div>
+          <div class="cert-meta-box">
+            <div class="cert-meta-lbl">Issued</div>
+            <div class="cert-meta-val" id="cm-date"></div>
+          </div>
+          <div class="cert-meta-box">
+            <div class="cert-meta-lbl">Certificate ID</div>
+            <div class="cert-meta-val" id="cm-id"></div>
+          </div>
         </div>
-      </div>
-      <div class="skill-group">
-        <div class="sg-title">🤝 SOFT SKILLS</div>
-        <div class="tags">
-          <span class="stag tpk">Communication</span>
-          <span class="stag tpk">Leadership</span>
-          <span class="stag tpk">Team Work</span>
-          <span class="stag tpk">Problem Solving</span>
-          <span class="stag tpk">Time Management</span>
+        <div id="cm-highlights-wrap" style="display:none">
+          <div class="modal-section-label">Included Courses / Highlights</div>
+          <ul class="modal-highlights" id="cm-highlights"></ul>
         </div>
-      </div>
-      <div class="skill-group">
-        <div class="sg-title">🌍 LANGUAGES</div>
-        <div class="tags">
-          <span class="stag tg">English — Fluent</span>
-          <span class="stag tg">Sindhi — Native</span>
-          <span class="stag tg">Urdu — Fluent</span>
+        <div class="cta-group" style="margin-top:22px">
+          <a href="#" target="_blank" rel="noopener" class="btn-solid-white" id="cm-open-img">Open Image ↗</a>
+          <a href="#" target="_blank" rel="noopener" class="btn-glass-pill" id="cm-verify">Verify Online ↗</a>
+          <button type="button" class="btn-glass-pill" data-close-modal>Close</button>
         </div>
       </div>
     </div>
   </div>
-</section>
 
-<!-- EDUCATION -->
-<section id="education" class="reveal">
-  <div class="sec-max">
-    <div class="sec-label">ACADEMIC JOURNEY</div>
-    <h2 class="sec-title">Education</h2>
-    <div class="edu-tl">
-      <div class="edu-item">
-        <div class="edu-dot"></div>
-        <div class="edu-card">
-          <div class="edu-deg">Bachelor of Science — Information Technology</div>
-          <div class="edu-inst">University of Sindh, Jamshoro</div>
-          <div class="edu-yr">2023 — 2027 (ONGOING)</div>
+  <!-- PROFILE QUICK SHEET MODAL -->
+  <div class="modal-backdrop" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="prof-name">
+    <div class="modal-dialog" style="max-width:480px">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close profile">×</button>
+      <div class="modal-body" style="padding:28px">
+        <div class="profile-card-head">
+          <img src="image/dp.jpg" alt="Raj Kumar Solanky" class="profile-card-photo" style="width:72px;height:72px" onerror="this.style.display='none'" />
+          <div>
+            <h3 class="profile-card-name" id="prof-name" style="font-size:1.35rem">Raj Kumar Solanky</h3>
+            <div class="profile-card-role">BS IT Student · University of Sindh</div>
+            <span class="edu-meta-year ongoing" style="margin-top:8px">Open to Opportunities</span>
+          </div>
         </div>
-      </div>
-      <div class="edu-item">
-        <div class="edu-dot" style="border-color:var(--p);box-shadow:0 0 8px var(--p);animation:none"></div>
-        <div class="edu-card">
-          <div class="edu-deg">Intermediate — Pre-Medical</div>
-          <div class="edu-inst">Board of Intermediate Education</div>
-          <div class="edu-yr">2020 — 2022</div>
+        <p class="panel-copy" style="font-size:0.88rem;margin-bottom:18px">
+          Passionate about software development, web technologies, Android apps, and 3D modeling. Based in Jamshoro, Sindh, Pakistan.
+        </p>
+        <div class="contact-rows">
+          <a href="mailto:rajkumar.solinky@gmail.com" class="contact-row">
+            <span class="contact-ico" aria-hidden="true">📧</span>
+            <span>rajkumar.solinky@gmail.com</span>
+          </a>
+          <a href="tel:+923021346064" class="contact-row">
+            <span class="contact-ico" aria-hidden="true">📞</span>
+            <span>+92 302 1346064</span>
+          </a>
+          <a href="https://linkedin.com/in/rajkumarsolanky/" target="_blank" rel="noopener" class="contact-row">
+            <span class="contact-ico" aria-hidden="true">🔗</span>
+            <span>linkedin.com/in/rajkumarsolanky</span>
+          </a>
         </div>
-      </div>
-      <div class="edu-item">
-        <div class="edu-dot" style="border-color:var(--pk);box-shadow:0 0 8px var(--pk);animation:none"></div>
-        <div class="edu-card">
-          <div class="edu-deg">Matriculation — Science</div>
-          <div class="edu-inst">Board of Secondary Education</div>
-          <div class="edu-yr">2018 — 2020</div>
-        </div>
-      </div>
-    </div>
-    <div style="margin-top:3.5rem">
-      <div style="font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.3em;color:var(--c);margin-bottom:1.2rem">CERTIFICATIONS</div>
-      <div class="cert-grid">
-        <div class="cert-card">
-          <div class="cert-ico">🏅</div>
-          <div><div class="cert-n">CIT</div><div class="cert-i">Certificate in Information Technology</div></div>
-        </div>
-        <div class="cert-card">
-          <div class="cert-ico">🌐</div>
-          <div><div class="cert-n">Web Design Certificate</div><div class="cert-i">Dotcom Center</div></div>
+        <div class="cta-group">
+          <a href="Raj%20Kumar%20Cv.pdf" target="_blank" rel="noopener" class="btn-solid-white">Download CV ↗</a>
+          <a href="#about" class="btn-glass-pill" data-close-modal>Full About</a>
         </div>
       </div>
     </div>
   </div>
-</section>
 
-<!-- INTERESTS + LANGUAGES -->
-<section id="more" class="reveal">
-  <div class="sec-max">
-    <div class="sec-label">MORE ABOUT ME</div>
-    <h2 class="sec-title">Interests &amp; Languages</h2>
-    <div class="two-col">
-      <div>
-        <div style="font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.25em;color:var(--muted);margin-bottom:1rem">INTERESTS</div>
-        <div class="int-item"><div class="int-dot"></div>Software Development</div>
-        <div class="int-item"><div class="int-dot"></div>Web Development</div>
-        <div class="int-item"><div class="int-dot"></div>3D Modeling &amp; Animation</div>
-        <div class="int-item"><div class="int-dot"></div>IT Projects &amp; Innovation</div>
+  <!-- QUICK SEARCH MODAL -->
+  <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="Search RajUniverse">
+    <div class="modal-dialog search-dialog">
+      <div class="search-bar-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.75">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+        </svg>
+        <input type="text" class="search-input" id="search-input" placeholder="Search projects, skills, certifications, education..." autocomplete="off" />
+        <span class="search-kbd">ESC</span>
       </div>
-      <div>
-        <div style="font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.25em;color:var(--muted);margin-bottom:1rem">LANGUAGES</div>
-        <div class="lang-row">
-          <div class="lang-card"><div class="lang-n">English</div><span class="lang-l ll-f">FLUENT</span></div>
-          <div class="lang-card"><div class="lang-n">Sindhi</div><span class="lang-l ll-n">NATIVE</span></div>
-          <div class="lang-card"><div class="lang-n">Urdu</div><span class="lang-l ll-f">FLUENT</span></div>
-        </div>
-      </div>
+      <div class="search-results" id="search-results"></div>
     </div>
   </div>
-</section>
 
-<!-- CONTACT -->
-<section id="contact" class="reveal">
-  <div class="sec-max">
-    <div class="contact-wrap">
-      <div class="sec-label" style="justify-content:center">LET'S CONNECT</div>
-      <h2 style="font-family:'Playfair Display';font-size:clamp(2rem,4vw,3rem);font-weight:700;margin:1rem 0 1.2rem">Build Something Extraordinary</h2>
-      <p style="color:var(--muted);font-size:.95rem;font-weight:300">Available for internships, collaborative projects, and professional opportunities.</p>
-      <div class="contact-btns">
-        <a href="mailto:rajkumar.solinky@gmail.com" class="btn-c">Email Me</a>
-        <a href="https://linkedin.com/in/rajkumarsolanky/" class="btn-g">LinkedIn</a>
-        <a href="#projects" class="btn-g">View Projects</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-in">
-    <p>© 2026 RAJ UNIVERSE · RAJ KUMAR SOLANKY</p>
-    <p>CRAFTED WITH CREATIVITY &amp; CODE 🚀</p>
-  </div>
-</footer>
-
-<script>
-// Intro
-window.addEventListener('load',()=>{setTimeout(()=>document.getElementById('intro').classList.add('gone'),1600)});
-
-// Burger
-document.getElementById('burg').addEventListener('click',()=>document.getElementById('mob').classList.toggle('open'));
-function closeMob(){document.getElementById('mob').classList.remove('open')}
-
-// Scroll progress
-window.addEventListener('scroll',()=>{
-  const h=document.documentElement;
-  document.getElementById('sp').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
-});
-
-// Reveal
-new IntersectionObserver((entries)=>{
-  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('active')});
-},{threshold:.08}).observe&&document.querySelectorAll('.reveal').forEach(el=>
-  new IntersectionObserver(([e])=>{if(e.isIntersecting)el.classList.add('active')},{threshold:.08}).observe(el)
-);
-
-// Spotlight on cards
-document.querySelectorAll('.glass-card,.proj-card,.skill-group,.edu-card,.cert-card,.lang-card').forEach(card=>{
-  card.style.position='relative';
-  const sh=document.createElement('div');
-  sh.style.cssText='position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;z-index:0;';
-  card.appendChild(sh);
-  card.addEventListener('mousemove',e=>{
-    const r=card.getBoundingClientRect();
-    const x=((e.clientX-r.left)/r.width*100).toFixed(1);
-    const y=((e.clientY-r.top)/r.height*100).toFixed(1);
-    sh.style.background=`radial-gradient(circle at ${x}% ${y}%,rgba(0,219,231,.09),transparent 65%)`;
-    sh.style.opacity='1';
-    const mx=(e.clientX-r.left)/r.width-.5;
-    const my=(e.clientY-r.top)/r.height-.5;
-    const tilt=card.classList.contains('lang-card')?6:9;
-    card.style.transform=`perspective(800px) rotateY(${mx*tilt}deg) rotateX(${-my*tilt}deg) translateY(-5px) scale(1.015)`;
-  });
-  card.addEventListener('mouseleave',()=>{
-    sh.style.opacity='0';
-    card.style.transform='perspective(800px) rotateY(0) rotateX(0) translateY(0) scale(1)';
-  });
-});
-
-// Particle Simulation — full screen grid spawn
-(function(){
-  const cv=document.getElementById('bg');
-  const cx=cv.getContext('2d');
-  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){cv.style.display='none';return}
-  let W,H,pts=[];
-  const mob=()=>W<768;
-  const N=()=>mob()?65:140;
-  const CDIST=()=>mob()?110:145;
-  const mouse={x:-9999,y:-9999};
-  let hue=185;
-
-  function resize(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight}
-
-  class P{
-    constructor(x,y){
-      this.x=x;this.y=y;
-      this.vx=(Math.random()-.5)*.55;
-      this.vy=(Math.random()-.5)*.55;
-      this.sz=Math.random()*1.5+.5;
-      this.ho=(Math.random()-.5)*70;
-      this.al=.25+Math.random()*.45;
-      this.trail=[];
-    }
-    update(){
-      // Mouse repel
-      const dx=this.x-mouse.x,dy=this.y-mouse.y;
-      const d=Math.sqrt(dx*dx+dy*dy)||1;
-      if(d<100){const f=.7*(1-d/100);this.vx+=dx/d*f*.055;this.vy+=dy/d*f*.055}
-      this.vx*=.996;this.vy*=.996;
-      const sp=Math.sqrt(this.vx*this.vx+this.vy*this.vy);
-      if(sp<.08){const a=Math.random()*Math.PI*2;this.vx+=Math.cos(a)*.07;this.vy+=Math.sin(a)*.07}
-      if(sp>1.6){this.vx*=1.6/sp;this.vy*=1.6/sp}
-      this.trail.push({x:this.x,y:this.y});
-      if(this.trail.length>10)this.trail.shift();
-      this.x+=this.vx;this.y+=this.vy;
-      if(this.x<-10)this.x=W+10;else if(this.x>W+10)this.x=-10;
-      if(this.y<-10)this.y=H+10;else if(this.y>H+10)this.y=-10;
-    }
-    draw(){
-      const h=(hue+this.ho+360)%360;
-      for(let i=1;i<this.trail.length;i++){
-        const t=i/this.trail.length;
-        cx.beginPath();cx.moveTo(this.trail[i-1].x,this.trail[i-1].y);cx.lineTo(this.trail[i].x,this.trail[i].y);
-        cx.strokeStyle=`hsla(${h},90%,65%,${t*this.al*.45})`;cx.lineWidth=this.sz*t*.7;cx.lineCap='round';cx.stroke();
-      }
-      const g=cx.createRadialGradient(this.x,this.y,0,this.x,this.y,this.sz*3);
-      g.addColorStop(0,`hsla(${h},95%,80%,${this.al})`);
-      g.addColorStop(1,`hsla(${h},85%,55%,0)`);
-      cx.beginPath();cx.arc(this.x,this.y,this.sz*3,0,Math.PI*2);cx.fillStyle=g;cx.fill();
-    }
-  }
-
-  function init(){
-    pts=[];
-    const n=N(),cols=Math.ceil(Math.sqrt(n*(W/H))),rows=Math.ceil(n/cols);
-    const cw=W/cols,ch=H/rows;let i=0;
-    outer:for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
-      if(i>=n)break outer;
-      pts.push(new P(c*cw+Math.random()*cw,r*ch+Math.random()*ch));i++;
-    }
-  }
-
-  function drawLines(){
-    const d=CDIST();
-    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
-      const a=pts[i],b=pts[j];
-      const dx=a.x-b.x,dy=a.y-b.y,dd=dx*dx+dy*dy;
-      if(dd<d*d){
-        const al=(1-Math.sqrt(dd)/d)*.1;
-        cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);
-        cx.strokeStyle=`hsla(${(hue+150)%360},70%,65%,${al})`;cx.lineWidth=.4;cx.stroke();
-      }
-    }
-  }
-
-  let fr=0;
-  function loop(){
-    requestAnimationFrame(loop);fr++;
-    if(fr%5===0)hue=(hue+.15)%360;
-    cx.fillStyle='rgba(5,5,5,0.16)';cx.fillRect(0,0,W,H);
-    drawLines();
-    pts.forEach(p=>{p.update();p.draw()});
-  }
-
-  window.addEventListener('mousemove',e=>{mouse.x=e.clientX;mouse.y=e.clientY});
-  window.addEventListener('mouseleave',()=>{mouse.x=-9999;mouse.y=-9999});
-  window.addEventListener('touchmove',e=>{mouse.x=e.touches[0].clientX;mouse.y=e.touches[0].clientY},{passive:true});
-  window.addEventListener('touchend',()=>{mouse.x=-9999;mouse.y=-9999});
-  window.addEventListener('resize',()=>{resize();init()});
-  resize();init();loop();
-})();
-</script>
+  <script src="script.js"></script>
 </body>
 </html>
