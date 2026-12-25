@@ -1264,11 +1264,13 @@ body.fx-off .fx-switch::after {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.65s var(--ease);
+  filter: blur(6px);
+  transform: scale(1.12);
+  transition: transform 0.65s var(--ease), filter 0.4s ease;
 }
 
 .poster-card:hover .poster-img {
-  transform: scale(1.06);
+  transform: scale(1.17);
 }
 
 .poster-scrim {
@@ -1770,11 +1772,13 @@ body.fx-off .fx-switch::after {
    -------------------------------------------------------------------------- */
 .about-panel-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
   gap: 20px;
 }
 
 .panel-glass {
+  min-width: 0;
+  overflow: hidden;
   border-radius: var(--radius-hero);
   padding: clamp(24px, 3vw, 34px);
   background: rgba(255, 255, 255, 0.08);
@@ -1811,11 +1815,12 @@ body.fx-off .fx-switch::after {
 
 .stats-strip {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
 
 .stat-tile {
+  min-width: 0;
   padding: 14px 16px;
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.07);
@@ -1998,6 +2003,7 @@ a.contact-row:hover {
 }
 
 .pc-item {
+  min-width: 0;
   display: flex;
   align-items: center;
   gap: 13px;
@@ -2052,6 +2058,7 @@ a.pc-item:hover {
 }
 
 .pc-arrow {
+  flex-shrink: 0;
   font-size: 0.85rem;
   color: rgba(232, 184, 109, 0.62);
   transition: transform 0.2s ease, color 0.2s ease;
@@ -2470,7 +2477,7 @@ a.pc-item:hover .pc-arrow {
   }
 
   .about-panel-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -2568,18 +2575,124 @@ a.pc-item:hover .pc-arrow {
     min-height: 310px;
   }
 
+  .panel-glass {
+    padding: 20px 16px;
+  }
+
+  .panel-heading {
+    font-size: 1.42rem;
+    margin-bottom: 10px;
+  }
+
+  .panel-copy {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+
   .stats-strip {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
   }
 
+  .stat-tile {
+    padding: 12px 6px;
+    text-align: center;
+  }
+
   .stat-num {
-    font-size: 1.4rem;
+    font-size: 1.35rem;
+  }
+
+  .stat-lbl {
+    font-size: 0.6rem;
+    letter-spacing: 0.02em;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+  }
+
+  .profile-connect-card {
+    gap: 16px;
+  }
+
+  .pc-head {
+    gap: 12px;
+    padding-bottom: 14px;
+  }
+
+  .pc-avatar-wrap {
+    width: 56px;
+    height: 56px;
+  }
+
+  .pc-name {
+    font-size: 1.24rem;
+  }
+
+  .pc-meta {
+    gap: 6px;
+    font-size: 0.74rem;
+  }
+
+  .pc-contact-list {
+    gap: 8px;
+  }
+
+  .pc-item {
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  .pc-ico {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+  }
+
+  .pc-lbl {
+    font-size: 0.62rem;
+  }
+
+  .pc-val {
+    font-size: 0.8rem;
+    line-height: 1.35;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .pc-actions {
+    gap: 8px;
+  }
+
+  .pc-btn-gold,
+  .pc-btn-outline {
+    padding: 11px 12px;
+    font-size: 0.84rem;
   }
 
   .cta-banner {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 350px) {
+  .stats-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stat-tile {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 10px 12px;
+    text-align: left;
+  }
+
+  .stat-lbl {
+    font-size: 0.68rem;
+    letter-spacing: 0.05em;
+    margin-top: 0;
   }
 }
 
