@@ -730,7 +730,7 @@
         .map((t) => `<span class="mini-tag">${t}</span>`)
         .join('');
 
-      const encodedImg = `certification/${encodeURIComponent(cert.file)}`;
+      const encodedImg = `image/${encodeURIComponent(cert.file)}`;
       card.innerHTML = `
         <img src="${encodedImg}" alt="${cert.title} certificate" class="cert-poster-img" loading="lazy" />
         <div class="poster-scrim"></div>
@@ -820,7 +820,7 @@
     const cert = CERTIFICATES.find((c) => c.id === id);
     if (!cert) return;
 
-    const encodedFile = `certification/${encodeURIComponent(cert.file)}`;
+    const encodedFile = `image/${encodeURIComponent(cert.file)}`;
     const imgEl = document.getElementById('cm-img');
     imgEl.src = encodedFile;
     imgEl.alt = `${cert.title} certificate`;
